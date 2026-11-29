@@ -1,6 +1,32 @@
 {
- "updated": "2026-11-22",
+ "updated": "2026-11-29",
  "items": [
+  {
+   "title": "S.W.A.T. Exiles",
+   "year": 2026,
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/643/1607536.jpg",
+   "posterKey": "show-287187",
+   "status": "watching",
+   "showStatus": "returning series",
+   "seasons": [
+    {
+     "n": 1,
+     "watched": 9,
+     "aired": 10
+    }
+   ],
+   "progress": 9,
+   "total": 10,
+   "minutes": 360,
+   "score": null,
+   "genres": [
+    "drama",
+    "crime"
+   ],
+   "language": "en",
+   "network": "STARZ",
+   "released": "2026-09-26"
+  },
   {
    "title": "Neagley",
    "year": 2026,
@@ -131,11 +157,11 @@
     {
      "n": 2,
      "watched": 0,
-     "aired": 4
+     "aired": 5
     }
    ],
    "progress": 10,
-   "total": 14,
+   "total": 15,
    "minutes": 330,
    "score": null,
    "genres": [
@@ -425,13 +451,13 @@
     },
     {
      "n": 3,
-     "watched": 0,
-     "aired": 2
+     "watched": 2,
+     "aired": 4
     }
    ],
-   "progress": 16,
-   "total": 18,
-   "minutes": 640,
+   "progress": 18,
+   "total": 20,
+   "minutes": 720,
    "score": null,
    "genres": [
     "action",
@@ -924,6 +950,69 @@
    "language": "en",
    "network": "ABC",
    "released": "2018-10-17"
+  },
+  {
+   "title": "S.W.A.T.",
+   "year": 2017,
+   "poster": "https://media.trakt.tv/shows/119137/medium/poster.webp",
+   "posterKey": "show-119137",
+   "status": "completed",
+   "showStatus": "ended",
+   "seasons": [
+    {
+     "n": 1,
+     "watched": 22,
+     "aired": 22
+    },
+    {
+     "n": 2,
+     "watched": 23,
+     "aired": 23
+    },
+    {
+     "n": 3,
+     "watched": 21,
+     "aired": 21
+    },
+    {
+     "n": 4,
+     "watched": 18,
+     "aired": 18
+    },
+    {
+     "n": 5,
+     "watched": 22,
+     "aired": 22
+    },
+    {
+     "n": 6,
+     "watched": 22,
+     "aired": 22
+    },
+    {
+     "n": 7,
+     "watched": 13,
+     "aired": 13
+    },
+    {
+     "n": 8,
+     "watched": 22,
+     "aired": 22
+    }
+   ],
+   "progress": 163,
+   "total": 163,
+   "minutes": 6520,
+   "score": null,
+   "genres": [
+    "drama",
+    "action",
+    "adventure",
+    "crime"
+   ],
+   "language": "en",
+   "network": "CBS",
+   "released": "2017-11-03"
   },
   {
    "title": "The Good Place",

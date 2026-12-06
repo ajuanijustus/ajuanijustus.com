@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-12-06",
  "items": [
   {
    "title": "S.W.A.T. Exiles",
@@ -126,11 +126,11 @@
     {
      "n": 2,
      "watched": 4,
-     "aired": 8
+     "aired": 9
     }
    ],
    "progress": 17,
-   "total": 21,
+   "total": 22,
    "minutes": 714,
    "score": null,
    "genres": [
@@ -157,11 +157,11 @@
     {
      "n": 2,
      "watched": 0,
-     "aired": 5
+     "aired": 6
     }
    ],
    "progress": 10,
-   "total": 15,
+   "total": 16,
    "minutes": 330,
    "score": null,
    "genres": [
@@ -283,11 +283,11 @@
     {
      "n": 3,
      "watched": 3,
-     "aired": 8
+     "aired": 9
     }
    ],
    "progress": 35,
-   "total": 40,
+   "total": 41,
    "minutes": 1540,
    "score": null,
    "genres": [
@@ -436,7 +436,7 @@
    "year": 2023,
    "poster": "https://media.trakt.tv/shows/194518/medium/poster.webp",
    "posterKey": "show-194518",
-   "status": "watching",
+   "status": "caught up",
    "showStatus": "returning series",
    "seasons": [
     {
@@ -451,13 +451,13 @@
     },
     {
      "n": 3,
-     "watched": 2,
-     "aired": 4
+     "watched": 6,
+     "aired": 6
     }
    ],
-   "progress": 18,
-   "total": 20,
-   "minutes": 720,
+   "progress": 22,
+   "total": 22,
+   "minutes": 880,
    "score": null,
    "genres": [
     "action",
@@ -538,6 +538,47 @@
    "language": "en",
    "network": "Apple TV",
    "released": "2023-05-05"
+  },
+  {
+   "title": "The Diplomat",
+   "year": 2023,
+   "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/646/1615567.jpg",
+   "posterKey": "show-196192",
+   "status": "caught up",
+   "showStatus": "returning series",
+   "seasons": [
+    {
+     "n": 1,
+     "watched": 8,
+     "aired": 8
+    },
+    {
+     "n": 2,
+     "watched": 6,
+     "aired": 6
+    },
+    {
+     "n": 3,
+     "watched": 8,
+     "aired": 8
+    },
+    {
+     "n": 4,
+     "watched": 8,
+     "aired": 8
+    }
+   ],
+   "progress": 30,
+   "total": 30,
+   "minutes": 1500,
+   "score": null,
+   "genres": [
+    "drama",
+    "thriller"
+   ],
+   "language": "en",
+   "network": "Netflix",
+   "released": "2023-04-20"
   },
   {
    "title": "Wednesday",
@@ -695,11 +736,11 @@
     {
      "n": 6,
      "watched": 0,
-     "aired": 6
+     "aired": 7
     }
    ],
    "progress": 70,
-   "total": 98,
+   "total": 99,
    "minutes": 1610,
    "score": null,
    "genres": [
@@ -839,6 +880,45 @@
    "language": "en",
    "network": "Disney+",
    "released": "2019-11-12"
+  },
+  {
+   "title": "His Dark Materials",
+   "year": 2019,
+   "poster": "https://media.trakt.tv/shows/144668/medium/poster.webp",
+   "posterKey": "show-144668",
+   "status": "completed",
+   "showStatus": "ended",
+   "seasons": [
+    {
+     "n": 1,
+     "watched": 8,
+     "aired": 8
+    },
+    {
+     "n": 2,
+     "watched": 7,
+     "aired": 7
+    },
+    {
+     "n": 3,
+     "watched": 8,
+     "aired": 8
+    }
+   ],
+   "progress": 23,
+   "total": 23,
+   "minutes": 1265,
+   "score": null,
+   "genres": [
+    "fantasy",
+    "drama",
+    "science-fiction",
+    "action",
+    "adventure"
+   ],
+   "language": "en",
+   "network": "BBC One",
+   "released": "2019-11-03"
   },
   {
    "title": "The Boys",

@@ -1,6 +1,22 @@
 {
- "updated": "2026-11-22",
+ "updated": "2026-12-06",
  "items": [
+  {
+   "id": "trakt-1398468",
+   "title": "You Can See Everything",
+   "year": 2026,
+   "released": "2026-10-16",
+   "rating": null,
+   "liked": false,
+   "genres": [
+    "documentary"
+   ],
+   "language": "en",
+   "country": "us",
+   "runtime": 175,
+   "poster": "https://media.trakt.tv/movies/1398468/medium/poster.webp",
+   "posterKey": "movie-1398468"
+  },
   {
    "id": "trakt-830859",
    "title": "The Love Hypothesis",
@@ -89,6 +105,24 @@
    "runtime": 167,
    "poster": "https://media.trakt.tv/movies/1011230/medium/poster.webp",
    "posterKey": "movie-1011230"
+  },
+  {
+   "id": "trakt-1049850",
+   "title": "Lokah Chapter 1: Chandra",
+   "year": 2025,
+   "released": "2025-08-28",
+   "rating": null,
+   "liked": false,
+   "genres": [
+    "action",
+    "adventure",
+    "fantasy"
+   ],
+   "language": "ml",
+   "country": "in",
+   "runtime": 151,
+   "poster": "https://media.trakt.tv/movies/1049850/medium/poster.webp",
+   "posterKey": "movie-1049850"
   },
   {
    "id": "trakt-1074813",

@@ -8,11 +8,18 @@
 // serves: 4
 // tags: dinner, spicy
 // photo: chicken-curry.jpg   (optional, goes in public/secret/kitchen/)
+// date: 2026-10-22            (optional, when i wrote it down)
 // ---
 // ## ingredients
 // - 500g chicken
 // ## steps
 // 1. ...
+//
+// an ingredients table with more than one amount column gets a toggle on the
+// site, so one recipe can carry a small batch and a big one:
+// | Ingredient | Serves 4 | Serves 12 |
+// |---|---|---|
+// | Rice | 300g | 900g |
 
 const fs = require("fs");
 const path = require("path");
@@ -39,6 +46,7 @@ if (fs.existsSync(dir)) {
       serves: meta.serves || null,
       tags: meta.tags ? meta.tags.split(",").map((t) => t.trim()).filter(Boolean) : [],
       photo: meta.photo || null,
+      date: meta.date || null,
       body: (m ? m[2] : text).trim(),
     });
   }

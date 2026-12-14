@@ -1,23 +1,23 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "items": [
   {
    "title": "NCIS: New York",
    "year": 2026,
    "poster": null,
    "posterKey": "show-318435",
-   "status": "watching",
+   "status": "caught up",
    "showStatus": "returning series",
    "seasons": [
     {
      "n": 1,
-     "watched": 0,
+     "watched": 8,
      "aired": 8
     }
    ],
-   "progress": 0,
+   "progress": 8,
    "total": 8,
-   "minutes": 0,
+   "minutes": 320,
    "score": null,
    "genres": [
     "crime",
@@ -37,13 +37,13 @@
    "seasons": [
     {
      "n": 1,
-     "watched": 0,
+     "watched": 9,
      "aired": 10
     }
    ],
-   "progress": 0,
+   "progress": 9,
    "total": 10,
-   "minutes": 0,
+   "minutes": 360,
    "score": null,
    "genres": [
     "drama",
@@ -85,18 +85,18 @@
    "year": 2026,
    "poster": "https://media.trakt.tv/shows/240718/medium/poster.webp",
    "posterKey": "show-240718",
-   "status": "watching",
+   "status": "caught up",
    "showStatus": "returning series",
    "seasons": [
     {
      "n": 1,
-     "watched": 0,
+     "watched": 10,
      "aired": 10
     }
    ],
-   "progress": 0,
+   "progress": 10,
    "total": 10,
-   "minutes": 0,
+   "minutes": 300,
    "score": null,
    "genres": [
     "comedy"
@@ -115,18 +115,18 @@
    "seasons": [
     {
      "n": 1,
-     "watched": 0,
+     "watched": 9,
      "aired": 9
     },
     {
      "n": 2,
-     "watched": 0,
+     "watched": 7,
      "aired": 7
     }
    ],
-   "progress": 0,
+   "progress": 16,
    "total": 16,
-   "minutes": 0,
+   "minutes": 720,
    "score": null,
    "genres": [
     "crime",
@@ -146,18 +146,18 @@
    "seasons": [
     {
      "n": 1,
-     "watched": 0,
+     "watched": 13,
      "aired": 13
     },
     {
      "n": 2,
-     "watched": 0,
+     "watched": 4,
      "aired": 10
     }
    ],
-   "progress": 0,
+   "progress": 17,
    "total": 23,
-   "minutes": 0,
+   "minutes": 714,
    "score": null,
    "genres": [
     "comedy",
@@ -177,7 +177,7 @@
    "seasons": [
     {
      "n": 1,
-     "watched": 0,
+     "watched": 10,
      "aired": 10
     },
     {
@@ -186,9 +186,9 @@
      "aired": 7
     }
    ],
-   "progress": 0,
+   "progress": 10,
    "total": 17,
-   "minutes": 0,
+   "minutes": 330,
    "score": null,
    "genres": [
     "comedy",
@@ -203,23 +203,23 @@
    "year": 2025,
    "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/641/1603022.jpg",
    "posterKey": "show-250203",
-   "status": "watching",
+   "status": "caught up",
    "showStatus": "returning series",
    "seasons": [
     {
      "n": 1,
-     "watched": 0,
+     "watched": 9,
      "aired": 9
     },
     {
      "n": 2,
-     "watched": 0,
+     "watched": 8,
      "aired": 8
     }
    ],
-   "progress": 0,
+   "progress": 17,
    "total": 17,
-   "minutes": 0,
+   "minutes": 425,
    "score": null,
    "genres": [
     "comedy"
@@ -238,18 +238,18 @@
    "seasons": [
     {
      "n": 1,
-     "watched": 0,
+     "watched": 10,
      "aired": 10
     },
     {
      "n": 2,
-     "watched": 0,
+     "watched": 10,
      "aired": 10
     }
    ],
-   "progress": 0,
+   "progress": 20,
    "total": 20,
-   "minutes": 0,
+   "minutes": 600,
    "score": null,
    "genres": [
     "comedy"
@@ -263,12 +263,12 @@
    "year": 2025,
    "poster": "https://media.trakt.tv/shows/232884/medium/poster.webp",
    "posterKey": "show-232884",
-   "status": "watching",
+   "status": "caught up",
    "showStatus": "returning series",
    "seasons": [
     {
      "n": 1,
-     "watched": 2,
+     "watched": 15,
      "aired": 15
     },
     {
@@ -277,9 +277,9 @@
      "aired": 15
     }
    ],
-   "progress": 17,
+   "progress": 30,
    "total": 30,
-   "minutes": 816,
+   "minutes": 1440,
    "score": null,
    "genres": [
     "drama"
@@ -298,23 +298,23 @@
    "seasons": [
     {
      "n": 1,
-     "watched": 0,
+     "watched": 10,
      "aired": 10
     },
     {
      "n": 2,
-     "watched": 0,
+     "watched": 22,
      "aired": 22
     },
     {
      "n": 3,
-     "watched": 0,
+     "watched": 3,
      "aired": 9
     }
    ],
-   "progress": 0,
+   "progress": 35,
    "total": 41,
-   "minutes": 0,
+   "minutes": 1540,
    "score": null,
    "genres": [
     "drama"
@@ -328,28 +328,28 @@
    "year": 2024,
    "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/644/1611236.jpg",
    "posterKey": "show-220040",
-   "status": "watching",
+   "status": "caught up",
    "showStatus": "returning series",
    "seasons": [
     {
      "n": 1,
-     "watched": 0,
+     "watched": 18,
      "aired": 18
     },
     {
      "n": 2,
-     "watched": 0,
+     "watched": 18,
      "aired": 18
     },
     {
      "n": 3,
-     "watched": 0,
+     "watched": 8,
      "aired": 8
     }
    ],
-   "progress": 0,
+   "progress": 44,
    "total": 44,
-   "minutes": 0,
+   "minutes": 1980,
    "score": null,
    "genres": [
     "crime",
@@ -369,7 +369,7 @@
    "seasons": [
     {
      "n": 1,
-     "watched": 0,
+     "watched": 10,
      "aired": 10
     },
     {
@@ -383,9 +383,9 @@
      "aired": 10
     }
    ],
-   "progress": 0,
+   "progress": 10,
    "total": 30,
-   "minutes": 0,
+   "minutes": 270,
    "score": null,
    "genres": [
     "comedy",
@@ -406,7 +406,7 @@
    "seasons": [
     {
      "n": 1,
-     "watched": 0,
+     "watched": 13,
      "aired": 13
     },
     {
@@ -415,9 +415,9 @@
      "aired": 18
     }
    ],
-   "progress": 0,
+   "progress": 13,
    "total": 31,
-   "minutes": 0,
+   "minutes": 585,
    "score": null,
    "genres": [
     "drama",
@@ -438,7 +438,7 @@
    "seasons": [
     {
      "n": 1,
-     "watched": 0,
+     "watched": 6,
      "aired": 6
     },
     {
@@ -447,9 +447,9 @@
      "aired": 6
     }
    ],
-   "progress": 0,
+   "progress": 6,
    "total": 12,
-   "minutes": 0,
+   "minutes": 270,
    "score": null,
    "genres": [
     "mystery",
@@ -471,18 +471,18 @@
    "seasons": [
     {
      "n": 1,
-     "watched": 0,
+     "watched": 8,
      "aired": 8
     },
     {
      "n": 2,
-     "watched": 0,
+     "watched": 8,
      "aired": 8
     }
    ],
-   "progress": 0,
+   "progress": 16,
    "total": 16,
-   "minutes": 0,
+   "minutes": 720,
    "score": null,
    "genres": [
     "thriller",
@@ -498,28 +498,28 @@
    "year": 2023,
    "poster": "https://media.trakt.tv/shows/194518/medium/poster.webp",
    "posterKey": "show-194518",
-   "status": "watching",
+   "status": "caught up",
    "showStatus": "returning series",
    "seasons": [
     {
      "n": 1,
-     "watched": 0,
+     "watched": 8,
      "aired": 8
     },
     {
      "n": 2,
-     "watched": 0,
+     "watched": 8,
      "aired": 8
     },
     {
      "n": 3,
-     "watched": 0,
+     "watched": 8,
      "aired": 8
     }
    ],
-   "progress": 0,
+   "progress": 24,
    "total": 24,
-   "minutes": 0,
+   "minutes": 960,
    "score": null,
    "genres": [
     "action",
@@ -542,7 +542,7 @@
    "seasons": [
     {
      "n": 1,
-     "watched": 0,
+     "watched": 8,
      "aired": 8
     },
     {
@@ -551,9 +551,9 @@
      "aired": 8
     }
    ],
-   "progress": 0,
+   "progress": 8,
    "total": 16,
-   "minutes": 0,
+   "minutes": 480,
    "score": null,
    "genres": [
     "action",
@@ -575,12 +575,12 @@
    "seasons": [
     {
      "n": 1,
-     "watched": 0,
+     "watched": 10,
      "aired": 10
     },
     {
      "n": 2,
-     "watched": 0,
+     "watched": 10,
      "aired": 10
     },
     {
@@ -589,9 +589,9 @@
      "aired": 10
     }
    ],
-   "progress": 0,
+   "progress": 20,
    "total": 30,
-   "minutes": 0,
+   "minutes": 1200,
    "score": null,
    "genres": [
     "drama",
@@ -606,33 +606,33 @@
    "year": 2023,
    "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/646/1615567.jpg",
    "posterKey": "show-196192",
-   "status": "watching",
+   "status": "caught up",
    "showStatus": "returning series",
    "seasons": [
     {
      "n": 1,
-     "watched": 0,
+     "watched": 8,
      "aired": 8
     },
     {
      "n": 2,
-     "watched": 0,
+     "watched": 6,
      "aired": 6
     },
     {
      "n": 3,
-     "watched": 0,
+     "watched": 8,
      "aired": 8
     },
     {
      "n": 4,
-     "watched": 0,
+     "watched": 8,
      "aired": 8
     }
    ],
-   "progress": 0,
+   "progress": 30,
    "total": 30,
-   "minutes": 0,
+   "minutes": 1500,
    "score": null,
    "genres": [
     "drama",
@@ -647,23 +647,23 @@
    "year": 2022,
    "poster": "https://media.trakt.tv/shows/173996/medium/poster.webp",
    "posterKey": "show-173996",
-   "status": "watching",
+   "status": "caught up",
    "showStatus": "returning series",
    "seasons": [
     {
      "n": 1,
-     "watched": 0,
+     "watched": 8,
      "aired": 8
     },
     {
      "n": 2,
-     "watched": 0,
+     "watched": 8,
      "aired": 8
     }
    ],
-   "progress": 0,
+   "progress": 16,
    "total": 16,
-   "minutes": 0,
+   "minutes": 880,
    "score": null,
    "genres": [
     "fantasy",
@@ -684,12 +684,12 @@
    "seasons": [
     {
      "n": 1,
-     "watched": 0,
+     "watched": 8,
      "aired": 8
     },
     {
      "n": 2,
-     "watched": 0,
+     "watched": 10,
      "aired": 10
     },
     {
@@ -708,9 +708,9 @@
      "aired": 8
     }
    ],
-   "progress": 0,
+   "progress": 18,
    "total": 46,
-   "minutes": 0,
+   "minutes": 630,
    "score": null,
    "genres": [
     "drama",
@@ -730,22 +730,22 @@
    "seasons": [
     {
      "n": 1,
-     "watched": 0,
+     "watched": 13,
      "aired": 13
     },
     {
      "n": 2,
-     "watched": 0,
+     "watched": 22,
      "aired": 22
     },
     {
      "n": 3,
-     "watched": 0,
+     "watched": 13,
      "aired": 13
     },
     {
      "n": 4,
-     "watched": 0,
+     "watched": 22,
      "aired": 22
     },
     {
@@ -759,9 +759,9 @@
      "aired": 8
     }
    ],
-   "progress": 0,
+   "progress": 70,
    "total": 100,
-   "minutes": 0,
+   "minutes": 1610,
    "score": null,
    "genres": [
     "comedy"
@@ -780,22 +780,22 @@
    "seasons": [
     {
      "n": 1,
-     "watched": 0,
+     "watched": 18,
      "aired": 18
     },
     {
      "n": 2,
-     "watched": 0,
+     "watched": 22,
      "aired": 22
     },
     {
      "n": 3,
-     "watched": 0,
+     "watched": 10,
      "aired": 10
     },
     {
      "n": 4,
-     "watched": 0,
+     "watched": 22,
      "aired": 22
     },
     {
@@ -809,9 +809,9 @@
      "aired": 4
     }
    ],
-   "progress": 0,
+   "progress": 72,
    "total": 98,
-   "minutes": 0,
+   "minutes": 1584,
    "score": null,
    "genres": [
     "comedy",

@@ -23,6 +23,7 @@ from datetime import date
 
 import requests
 
+API = "https://api.trakt.tv"
 MOVIES = "src/data/movies.json"
 TV = "src/data/tv.json"
 
@@ -38,6 +39,25 @@ def save(path, items):
     if items != load(path)["items"]:
         with open(path, "w", encoding="utf-8") as f:
             json.dump({"updated": date.today().isoformat(), "items": items}, f, indent=1, ensure_ascii=False)
+
+
+def paged(s, path, **params):
+    # trakt hands most things out a page at a time now (100 by default, 250 at most,
+    # and sometimes fewer than asked), so keep asking until a page comes back empty.
+    # past the end some endpoints repeat the last page instead, so stop on that too
+    last = None
+    for page in range(1, 400):
+        r = s.get(f"{API}{path}", params={**params, "page": page, "limit": 250}, timeout=60)
+        r.raise_for_status()
+        data = r.json()
+        if not data:
+            return
+        first = json.dumps(data[0], sort_keys=True)
+        if first == last:
+            return
+        last = first
+        yield from data
+        time.sleep(0.2)
 
 
 def trakt_poster(media):
@@ -93,11 +113,9 @@ class Posters:
 
 def movies(s, user, posters):
     # one entry per film. when i watched it isn't kept, i backlog stuff whenever and the dates mean nothing
-    ratings = {r["movie"]["ids"]["trakt"]: r["rating"] for r in s.get(f"https://api.trakt.tv/users/{user}/ratings/movies", timeout=30).json()}
-    watched = s.get(f"https://api.trakt.tv/users/{user}/watched/movies", params={"extended": "full,images"}, timeout=30)
-    watched.raise_for_status()
+    ratings = {r["movie"]["ids"]["trakt"]: r["rating"] for r in paged(s, f"/users/{user}/ratings/movies")}
     items = []
-    for w in watched.json():
+    for w in paged(s, f"/users/{user}/watched/movies", extended="full,images"):
         m = w["movie"]
         tid = m["ids"]["trakt"]
         key, poster = posters.movie(m)
@@ -125,45 +143,41 @@ ENDED = {"ended", "canceled"}
 
 def list_shows(s, user, slug):
     # {trakt id: show} for one of my public lists
-    r = s.get(f"https://api.trakt.tv/users/{user}/lists/{slug}/items/shows", params={"extended": "full,images"}, timeout=30)
-    if r.status_code == 404:
-        return {}
-    if r.status_code in (401, 403):
-        # the list exists but isn't public, so the site can't see it. carry on without it
-        print(f"::warning::trakt list \"{slug}\" is private, set it to public or delete it")
-        return {}
-    r.raise_for_status()
-    return {x["show"]["ids"]["trakt"]: x["show"] for x in r.json() if x.get("show")}
+    try:
+        return {x["show"]["ids"]["trakt"]: x["show"] for x in paged(s, f"/users/{user}/lists/{slug}/items/shows", extended="full,images") if x.get("show")}
+    except requests.HTTPError as e:
+        if e.response.status_code == 404:
+            return {}
+        if e.response.status_code in (401, 403):
+            # the list exists but isn't public, so the site can't see it. carry on without it
+            print(f"::warning::trakt list \"{slug}\" is private, set it to public or delete it")
+            return {}
+        raise
 
 
 def history(s, user):
-    # every episode play, a page at a time
-    page, pages = 1, 1
-    while page <= pages:
-        r = s.get(f"https://api.trakt.tv/users/{user}/history/episodes", params={"page": page, "limit": 1000, "extended": "full,images"}, timeout=60)
-        if not r.ok:
-            print(f"::warning::trakt history said {r.status_code}, episode counts may be short")
-            return
-        pages = int(r.headers.get("X-Pagination-Page-Count", 1))
-        yield from (h for h in r.json() if h.get("show") and h.get("episode"))
-        page += 1
-        time.sleep(0.2)
+    # every episode play
+    try:
+        return [h for h in paged(s, f"/users/{user}/history/episodes", extended="full,images") if h.get("show") and h.get("episode")]
+    except requests.HTTPError as e:
+        print(f"::warning::trakt history said {e.response.status_code}, episode counts may be short")
+        return []
 
 
 def shows(s, user, posters):
-    ratings = {r["show"]["ids"]["trakt"]: r["rating"] for r in s.get(f"https://api.trakt.tv/users/{user}/ratings/shows", timeout=30).json()}
+    ratings = {r["show"]["ids"]["trakt"]: r["rating"] for r in paged(s, f"/users/{user}/ratings/shows")}
     dropped = list_shows(s, user, "dropped")
     done = list_shows(s, user, "done")
-    watched = s.get(f"https://api.trakt.tv/users/{user}/watched/shows", params={"extended": "full,images"}, timeout=30)
-    watched.raise_for_status()
 
     # episodes seen, from both the watched summary and the full history, since
-    # episodes marked with an unknown date don't always show up in the summary
+    # episodes marked with an unknown date don't always show up in the summary.
+    # the summary only lists seasons with extended=progress, and that version of
+    # each show is cut down, so the full details come from a second pass
     seen_eps = {}
-    shows_by_id = {}
-    for w in watched.json():
+    shows_by_id = {w["show"]["ids"]["trakt"]: w["show"] for w in paged(s, f"/users/{user}/watched/shows", extended="full,images")}
+    for w in paged(s, f"/users/{user}/watched/shows", extended="progress"):
         show = w["show"]
-        shows_by_id[show["ids"]["trakt"]] = show
+        shows_by_id.setdefault(show["ids"]["trakt"], show)
         eps = seen_eps.setdefault(show["ids"]["trakt"], set())
         for season in w.get("seasons", []):
             eps.update((season["number"], e["number"]) for e in season.get("episodes", []))
@@ -188,15 +202,16 @@ def shows(s, user, posters):
             entries.append((show, {}))
             seen_ids.add(tid)
     # watchlist shows i haven't started count as "still watching", the same way anilist does it
-    wl = s.get(f"https://api.trakt.tv/users/{user}/watchlist/shows", params={"extended": "full,images"}, timeout=30)
-    if wl.ok:
-        entries += [(x["show"], {}) for x in wl.json() if x.get("show") and x["show"]["ids"]["trakt"] not in seen_ids]
+    try:
+        entries += [(x["show"], {}) for x in paged(s, f"/users/{user}/watchlist/shows", extended="full,images") if x.get("show") and x["show"]["ids"]["trakt"] not in seen_ids]
+    except requests.HTTPError as e:
+        print(f"::warning::trakt watchlist said {e.response.status_code}, shows i haven't started are missing")
 
     items = []
     for show, seen_by_season in entries:
         ids = show.get("ids", {})
 
-        r = s.get(f"https://api.trakt.tv/shows/{ids['trakt']}/seasons", params={"extended": "full"}, timeout=30)
+        r = s.get(f"{API}/shows/{ids['trakt']}/seasons", params={"extended": "full"}, timeout=30)
         aired_by_season = {x["number"]: x.get("aired_episodes") or 0 for x in (r.json() if r.ok else [])}
         time.sleep(0.2)
 
@@ -253,7 +268,7 @@ def main():
     s.headers.update({"trakt-api-key": client, "trakt-api-version": "2", "Content-Type": "application/json"})
     posters = Posters(MOVIES, TV)
 
-    check = s.get(f"https://api.trakt.tv/users/{user}", timeout=30)
+    check = s.get(f"{API}/users/{user}", timeout=30)
     if check.status_code in (401, 403):
         raise SystemExit(f"trakt said {check.status_code}: either the TRAKT_CLIENT_ID secret is wrong (it should be the client id, not the client secret) or the profile is private")
     if check.status_code == 404:

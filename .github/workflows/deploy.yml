@@ -1,0 +1,50 @@
+name: deploy
+
+# every push to master rebuilds the site and publishes it to gh-pages.
+# the weekly data update deploys on its own, and its commits don't start this one
+# (pushes made with GITHUB_TOKEN never trigger other workflows).
+
+on:
+  push:
+    branches: [master]
+    paths-ignore:
+      - "README.md"
+      - "brand/**"
+      - "scripts/brand/**"
+      - "scripts/photo/**"
+      - "github-overhaul/**"
+
+permissions:
+  contents: write
+
+# shares a group with the data update so two runs never push to gh-pages at once
+concurrency:
+  group: site
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+
+      # CI=false so lint warnings don't fail the build
+      - env:
+          CI: false
+        run: |
+          npm ci --ignore-scripts --no-audit --no-fund || npm install --ignore-scripts --no-audit --no-fund
+          npm run build
+
+      - uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./build
+          publish_branch: gh-pages
+          user_name: ajuanijustus
+          user_email: 35808017+ajuanijustus@users.noreply.github.com
+          commit_message: deploy

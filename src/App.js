@@ -32,11 +32,28 @@ const Live = lazy(() => import("./pages/secret/Live"));
 const Plants = lazy(() => import("./pages/secret/Plants"));
 const Kitchen = lazy(() => import("./pages/secret/Kitchen"));
 
+const THEME_KEY = "theme";
+
+// the visitor's last choice, otherwise whatever their device is set to
+function startingTheme() {
+  try {
+    const saved = localStorage.getItem(THEME_KEY);
+    if (saved === "light") return lightTheme;
+    if (saved === "dark") return darkTheme;
+  } catch (e) {}
+  if (window.matchMedia) return window.matchMedia("(prefers-color-scheme: light)").matches ? lightTheme : darkTheme;
+  return chosenTheme;
+}
+
 function App() {
-  const [currentTheme, setCurrentTheme] = useState(chosenTheme);
+  const [currentTheme, setCurrentTheme] = useState(startingTheme);
 
   const handleThemeToggle = () => {
-    setCurrentTheme(currentTheme === lightTheme ? darkTheme : lightTheme);
+    const next = currentTheme === lightTheme ? darkTheme : lightTheme;
+    setCurrentTheme(next);
+    try {
+      localStorage.setItem(THEME_KEY, next === lightTheme ? "light" : "dark");
+    } catch (e) {}
   };
 
   const pageProps = { theme: currentTheme, onToggle: handleThemeToggle };

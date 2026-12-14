@@ -8,7 +8,7 @@ const GOAL = [4, 4];
 const WORK = [2, 3];
 const WALLS = ["1,1", "2,1", "3,3", "1,3"];
 const STEP_COST = 0.04;
-const FACE = `${process.env.PUBLIC_URL}/favicon-96x96.png`;
+const FACE = "/favicon-96x96.png";
 const TREATS = ["📚", "🎬", "🎮", "🍿"];
 
 const MOVES = {

@@ -6,10 +6,13 @@ Guide for myself since I'm gonna be just as lost, if not more when I look at thi
 
 npm start
 
+(vite, on localhost:3000. `npm run build` then `npm run preview` to check the real build)
+
 ## deploy
 
 git push
-npm run deploy
+
+pushing to master builds and publishes the site (.github/workflows/deploy.yml). `npm run deploy` still works from my laptop if actions is down.
 
 (build also runs scripts/postbuild.js which makes a separate index.html for every page, plus sitemap.xml and 404.html, so github pages serves real urls)
 
@@ -18,9 +21,9 @@ npm run deploy
 - content (bio, news, publications, teaching, talks, awards, outreach, service, socials): src/config/portfolio.js
 - main pages: home, research (/research), teaching & outreach (/teaching), all news (/news, not in the menu, linked from the home page)
 - page titles / descriptions for google: src/config/seo.json
-- structured data about me (for google knowledge panel): the ld+json block in public/index.html. update it when portfolio.js changes
+- structured data about me (for google knowledge panel): the ld+json block in index.html (project root). update it when portfolio.js changes
 - CV: public/cv.pdf (always at ajuanijustus.com/cv.pdf)
-- if I add a new page: add the route in App.js AND in seo.json
+- if I add a new page: add the route in App.jsx AND in seo.json
 
 ## secret pages
 
@@ -168,5 +171,4 @@ or, if that fails:
 rm -rf node_modules package-lock.json
 npm install
 
-npm audit warnings are from create-react-app's build tools. the site is static files, so they don't affect the live site.
-the "overrides" in package.json pin patched versions of some of those tools. what's left (webpack-dev-server, svgo, jest) can only go by moving off react-scripts.
+the site builds with vite (it moved off create-react-app in december 2026). files with jsx in them have to end in .jsx, vite won't read jsx in .js files.

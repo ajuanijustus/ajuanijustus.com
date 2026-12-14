@@ -10,7 +10,7 @@ import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 
 import styled from "styled-components";
 
-const myResume = `${process.env.PUBLIC_URL}/cv.pdf`;
+const myResume = "/cv.pdf";
 
 const CompactIconWrapper = styled.span`
   display: inline-flex;
@@ -60,7 +60,7 @@ export default function Contact(props) {
             
             <div className="contact-image-panel">
               <img
-                src={require(`../../assets/images/${ContactData["profile_image_path"]}`)}
+                src={new URL(`../../assets/images/${ContactData["profile_image_path"]}`, import.meta.url).href}
                 alt={`${greeting.title}`}
                 className="contact-profile-img"
               />

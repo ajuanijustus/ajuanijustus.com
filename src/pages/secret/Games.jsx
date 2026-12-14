@@ -9,7 +9,7 @@ import "./secret-pages.css";
 // anything else: put an image in public/secret/games/ and set "cover" to the file name.
 const coverOf = (g) =>
   g.cover
-    ? `${process.env.PUBLIC_URL}/secret/games/${g.cover}`
+    ? `/secret/games/${g.cover}`
     : g.steam
     ? `https://cdn.cloudflare.steamstatic.com/steam/apps/${g.steam}/header.jpg`
     : null;
@@ -84,7 +84,7 @@ export default function Games(props) {
                 key={c.clip}
                 title={c.title}
                 source="Twitch clip"
-                thumb={c.thumb ? `${process.env.PUBLIC_URL}/secret/games/${c.thumb}` : null}
+                thumb={c.thumb ? `/secret/games/${c.thumb}` : null}
                 src={`https://clips.twitch.tv/embed?clip=${c.clip}&parent=${host}&autoplay=true`}
               />
             ))}

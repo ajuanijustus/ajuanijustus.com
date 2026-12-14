@@ -1,4 +1,4 @@
-// runs after `react-scripts build`.
+// runs after `vite build`.
 // github pages has no server side routing, so each page gets its own index.html
 // (build/contact/index.html etc.) with the right title/description/canonical baked in.
 // also writes sitemap.xml and 404.html.

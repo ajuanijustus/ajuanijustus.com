@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from "react";
 import "./Splash.css";
-import LoaderLogo from "../../components/Loader/LoaderLogo.js";
+import LoaderLogo from "../../components/Loader/LoaderLogo";
 import Home from "../home/HomeComponent";
 import { darkTheme } from "../../config/theme.js";
 

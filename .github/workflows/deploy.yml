@@ -33,10 +33,7 @@ jobs:
           node-version: 24
           cache: npm
 
-      # CI=false so lint warnings don't fail the build
-      - env:
-          CI: false
-        run: |
+      - run: |
           npm ci --ignore-scripts --no-audit --no-fund || npm install --ignore-scripts --no-audit --no-fund
           npm run build
 

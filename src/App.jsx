@@ -12,7 +12,7 @@ import Contact from "./pages/contact/ContactComponent";
 
 import PersonalContact from "./pages/personal_contact/ContactComponent";
 
-import LegacyHome from "./pages/legacy_home/HomeComponent.js";
+import LegacyHome from "./pages/legacy_home/HomeComponent";
 import LegacyContact from "./pages/legacy_contact/ContactComponent";
 
 import Splash from "./pages/splash/Splash";

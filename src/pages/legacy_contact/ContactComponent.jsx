@@ -9,7 +9,7 @@ import { Fade } from 'react-awesome-reveal';
 import "./ContactComponent.css";
 import { contactPageData, socialMediaLinksLegacy } from "../../config/portfolio.js";
 
-const myResume = `${process.env.PUBLIC_URL}/cv.pdf`;
+const myResume = "/cv.pdf";
 
 
 const ContactData = contactPageData.contactSection;
@@ -26,7 +26,7 @@ class LegacyContact extends Component {
             <div className="contact-heading-div">
               <div className="contact-heading-img-div">
                 <img
-                  src={require(`../../assets/images/${ContactData["profile_image_path"]}`)}
+                  src={new URL(`../../assets/images/${ContactData["profile_image_path"]}`, import.meta.url).href}
                   alt=""
                 />
               </div>

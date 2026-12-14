@@ -87,7 +87,7 @@ function counts(body) {
 
 const fmtDate = (d) => (d ? new Date(d).toLocaleDateString("en-GB", { month: "short", year: "numeric" }).toLowerCase() : null);
 
-const photo = (r) => (r.photo ? `${process.env.PUBLIC_URL}/secret/kitchen/${r.photo}` : null);
+const photo = (r) => (r.photo ? `/secret/kitchen/${r.photo}` : null);
 
 export default function Kitchen(props) {
   const [open, setOpen] = useState(null);

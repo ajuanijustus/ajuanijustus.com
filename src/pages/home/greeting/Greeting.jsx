@@ -6,7 +6,7 @@ import { greeting, socialMediaLinks } from "../../../config/portfolio";
 import { Fade } from "react-awesome-reveal";
 import profilePic from "../../../assets/images/linkedin_dp_overlay_round_repos.png";
 
-const myResume = `${process.env.PUBLIC_URL}/cv.pdf`;
+const myResume = "/cv.pdf";
 
 
 export default function Greeting(props) {

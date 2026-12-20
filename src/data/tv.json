@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-20",
  "items": [
   {
    "title": "NCIS: New York",
@@ -183,11 +183,11 @@
     {
      "n": 2,
      "watched": 0,
-     "aired": 7
+     "aired": 8
     }
    ],
    "progress": 10,
-   "total": 17,
+   "total": 18,
    "minutes": 330,
    "score": null,
    "genres": [
